@@ -1,11 +1,4 @@
 # FireBusters VR
-
-![image](https://github.com/marcusleeeugene/FireBusters-VR/blob/main/FireBustersVR.gif)
-
-Promotional Video: https://youtu.be/pvLvX5iLoJ8
-
-Video Walkthrough: https://youtu.be/w8NYlh0UM6o
-
 ## About the Game
 
 FireBusters VR is a virtual reality game that enhances the fire safety education experience for you through a fun and immersive journey. By creating a safe space to experiment and play with various classes of fires, we hope to educate you about the different fire extinguishers available and increase your fire safety knowledge. Our open-world concept also enables you to freely interact with various fire extinguishers or even flammable objects to create huge fires.
@@ -21,13 +14,6 @@ Our game consists of 3 levels as follows:
 
 ![image](https://raw.githubusercontent.com/marcusleeeugene/FireBusters-VR/main/firebusters%20poster-voting-qr-new.png)
 
-Done By:
-- Marcus Lee Eugene
-- Lim JunXue
-- Tay Kai Xiang
-- Ryan Tan Yu Xiang
-- Cheng WanYin
-
 ## Instructions to run
 1. Clone Project
 2. Open with Unity version 2020.2.1f1 (preferred)
@@ -35,8 +21,6 @@ Done By:
 4. Edit > Clear All PlayerPrefs 
 5. Select "Start Point" scene and run
 
-(Alternatively you may run directly from the .exe file from the following link, although running in Unity is highly recommended)
-https://drive.google.com/file/d/1-25tuD4CBRVcTbqlF8XwR52w7sUcgZpo/view?usp=sharing 
 
 ## Assets used
 ### Unity Asset Store
@@ -62,4 +46,3 @@ https://drive.google.com/file/d/1-25tuD4CBRVcTbqlF8XwR52w7sUcgZpo/view?usp=shari
 - https://free3d.com/3d-model/nine-volt-battery-2425.html (Battery)
 - https://free3d.com/3d-model/cooking-oil-jerry-can-88575.html (Jerry can)
 - https://www.cadnav.com/3d-models/model-9511.html (Faucet)
-
